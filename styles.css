@@ -65,7 +65,7 @@ nav a { font-size: .875rem; color: var(--body); padding-block: 10px; transition:
 nav a:hover { color: var(--ink); }
 nav .nav-cta { padding: 8px 16px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); transition: background .2s, color .2s; }
 nav .nav-cta:hover { background: var(--ink); color: var(--inverse); }
-.menu-toggle { display: none; width: 44px; height: 44px; margin-right: -10px; border: 0; background: none; cursor: pointer; place-items: center; }
+.menu-toggle { display: none; width: 44px; height: 44px; margin-right: 0; border: 0; background: none; cursor: pointer; place-items: center; }
 .menu-bars, .menu-bars::before, .menu-bars::after { display: block; width: 20px; height: 1.5px; background: var(--ink); border-radius: 2px; transition: transform .25s, background .2s; }
 .menu-bars { position: relative; }
 .menu-bars::before, .menu-bars::after { content: ''; position: absolute; left: 0; }
